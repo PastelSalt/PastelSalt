@@ -247,7 +247,7 @@ HEAD_CSS = ('.bob{animation:bob 4s cubic-bezier(.34,1.56,.64,1) infinite both}'
 for key, (w, h, phone) in HEAD.items():
     if phone:
         deco = (placed('fl-pink', 46, 84, 'bob') + placed('fl-purple', 392, 402, 'bob', .12) + placed('fl-white', 56, 420, 'bob', .24)
-                + placed('badge', w - 62, 58, 'spin') + twinkle(378, 138, 1, '#fff', 0) + twinkle(70, 300, .8, '#e95399', .12)
+                + placed('badge', w - 62, 58, 'spin') + twinkle(402, 190, 1, '#e95399', 0) + twinkle(70, 300, .8, '#e95399', .12)
                 + twinkle(402, 300, .7, '#2a9ef9', .24))
     else:
         deco = (placed('fl-pink', 70, 236, 'bob') + placed('fl-purple', 808, 270, 'bob', .12) + placed('fl-white', 132, 324, 'bob', .24)
